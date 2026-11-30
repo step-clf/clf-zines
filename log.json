@@ -86,6 +86,21 @@
       "ig_note": "Instagram post re-created 2026-11-24 after the IG channel was reconnected (old IG posts were deleted)."
     },
     {
+      "email_date": "2027-01-01",
+      "title": "Our 2027 queer agenda",
+      "slug": "queer-agenda",
+      "style": "riso-poster",
+      "lead": "jix",
+      "status": "scheduled",
+      "postiz_ids": {
+        "instagram": "cmx3i70z005h3lp07w74xzmd1",
+        "facebook": "cmx3i711f05h5lp07aq8wnh33",
+        "tumblr": "cmx3i712c05h6lp07mnjlyxdx",
+        "bluesky": "cmx3i713305h7lp077o8jqgpe"
+      },
+      "note": "Jix hosts cover + CTA (with Starsi, Zeep); Princette p2, Zeep p3, Morrie butt p4, Shimmer p5. Email's 'f*cking your trans polycule' line left out of socials for IG safety."
+    },
+    {
       "email_date": "2027-01-15",
       "title": "The earthquake in your pants",
       "slug": "rumblies",
